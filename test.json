@@ -1,8 +1,8 @@
 {
-  "version": "0.14.1",
-  "build": 47,
+  "version": "0.14.2",
+  "build": 49,
   "runtime": "7f3877e3a51e390ca412d655340b059c821b1650",
-  "tag": "v0.14.1-build47",
-  "apk": "https://github.com/eduardddd89/trusa-bopm-apk/releases/download/v0.14.1-build47/AuditIncendiu-v0.14.1-build47.apk",
-  "date": "2026-12-28T19:41:59.342Z"
+  "tag": "v0.14.2-build49",
+  "apk": "https://github.com/eduardddd89/trusa-bopm-apk/releases/download/v0.14.2-build49/AuditIncendiu-v0.14.2-build49.apk",
+  "date": "2026-12-29T15:17:41.948Z"
 }
